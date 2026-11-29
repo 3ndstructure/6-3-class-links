@@ -1,15 +1,16 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "notice": "",
   "links": [
     {
-      "name": "장래희망 조사",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScJKmXy1gVis4bSLAVyLYIj1mgtHCVzgpEBZQTOBTCsXgb9rQ/viewform",
-      "emoji": "🌱",
+      "name": "세계 무역 지도",
+      "url": "https://padlet.com/ghdtjdwhd123/padlet-s025xjjnustmnjpzwy0c",
+      "emoji": "🗺️",
       "isNew": false,
       "featured": true,
-      "label": "⭐ 중요",
-      "desc": "내 이름을 고르고 장래희망을 적은 뒤 제출해 주세요"
+      "label": "📖 사회 시간",
+      "desc": "사회 시간에 선생님 안내에 따라 접속하세요",
+      "group": "📚 수업 자료"
     },
     {
       "name": "왕국의 여섯 번째 겨울",
