@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "notice": "",
   "links": [
     {
-      "name": "무역왕의 항해",
-      "url": "https://trade-king-voyage-icecream.aijinssam.workers.dev/",
-      "emoji": "⛵",
-      "isNew": false,
-      "featured": true,
-      "label": "📖 사회 시간",
-      "desc": "사회 시간에 선생님 안내에 따라 접속하세요",
-      "group": "🧠 퀴즈·복습 게임"
-    },
-    {
-      "name": "세계 무역 지도",
-      "url": "https://padlet.com/ghdtjdwhd123/padlet-s025xjjnustmnjpzwy0c",
-      "emoji": "🗺️",
+      "name": "대한민국 경제 성장 탐사대",
+      "url": "https://koreaneconomicstatistics.pages.dev/#home",
+      "emoji": "📈",
       "isNew": false,
       "featured": true,
       "label": "📖 사회 시간",
@@ -127,6 +117,14 @@
       "group": "🧠 퀴즈·복습 게임"
     },
     {
+      "name": "무역왕의 항해",
+      "url": "https://trade-king-voyage-icecream.aijinssam.workers.dev/",
+      "emoji": "⛵",
+      "isNew": false,
+      "featured": false,
+      "group": "🧠 퀴즈·복습 게임"
+    },
+    {
       "name": "디드 (디지털 드로잉)",
       "url": "https://xn--hy1b4d.com/",
       "emoji": "🖌️",
@@ -218,6 +216,14 @@
       "name": "바느질 물통 만들기",
       "url": "https://www.canva.com/design/DAHbsATvW2E/IThkWF2aZeDhLvnlTTXDKA/view?utm_content=DAHbsATvW2E&utm_campaign=designshare&utm_medium=link&utm_source=viewer",
       "emoji": "🧵",
+      "isNew": false,
+      "featured": false,
+      "group": "📚 수업 자료"
+    },
+    {
+      "name": "세계 무역 지도",
+      "url": "https://padlet.com/ghdtjdwhd123/padlet-s025xjjnustmnjpzwy0c",
+      "emoji": "🗺️",
       "isNew": false,
       "featured": false,
       "group": "📚 수업 자료"
