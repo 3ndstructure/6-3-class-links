@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "notice": "",
   "links": [
+    {
+      "name": "대한민국 1953",
+      "url": "https://returnto1953.pages.dev/",
+      "emoji": "🇰🇷",
+      "isNew": false,
+      "featured": true,
+      "label": "📖 사회 시간",
+      "desc": "사회 시간에 선생님 안내에 따라 접속하세요",
+      "group": "📚 수업 자료"
+    },
     {
       "name": "로봇 대결 아레나",
       "url": "https://hyungame.duckdns.org/robot/",
@@ -11,26 +21,6 @@
       "label": "⭐ 중요",
       "desc": "수업 시간에 선생님 안내에 따라 접속하세요",
       "group": "🧠 퀴즈·복습 게임"
-    },
-    {
-      "name": "1. 대한민국 경제 성장 탐사대",
-      "url": "https://koreaneconomicstatistics.pages.dev/#home",
-      "emoji": "📈",
-      "isNew": false,
-      "featured": true,
-      "label": "📖 사회 시간",
-      "desc": "사회 시간에 선생님 안내에 따라 접속하세요",
-      "group": "📚 수업 자료"
-    },
-    {
-      "name": "2. 경제성장에 따른 생활모습 변화 기사문 작성 패들렛",
-      "url": "https://padlet.com/ghdtjdwhd123/padlet-s0265bcb8sz027xjfuip",
-      "emoji": "📰",
-      "isNew": false,
-      "featured": true,
-      "label": "📖 사회 시간",
-      "desc": "탐사를 마친 뒤, 기사문을 작성해서 올려요",
-      "group": "📚 수업 자료"
     },
     {
       "name": "챠오챠오",
@@ -244,6 +234,22 @@
       "name": "세계 무역 지도",
       "url": "https://padlet.com/ghdtjdwhd123/padlet-s025xjjnustmnjpzwy0c",
       "emoji": "🗺️",
+      "isNew": false,
+      "featured": false,
+      "group": "📚 수업 자료"
+    },
+    {
+      "name": "대한민국 경제 성장 탐사대",
+      "url": "https://koreaneconomicstatistics.pages.dev/#home",
+      "emoji": "📈",
+      "isNew": false,
+      "featured": false,
+      "group": "📚 수업 자료"
+    },
+    {
+      "name": "경제성장에 따른 생활모습 변화 기사문 작성 패들렛",
+      "url": "https://padlet.com/ghdtjdwhd123/padlet-s0265bcb8sz027xjfuip",
+      "emoji": "📰",
       "isNew": false,
       "featured": false,
       "group": "📚 수업 자료"
