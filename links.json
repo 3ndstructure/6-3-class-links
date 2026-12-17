@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "notice": "",
   "links": [
     {
-      "name": "원 한판!",
-      "url": "https://circle6-hanpan.kcyboy123.workers.dev/match/",
-      "emoji": "⭕",
-      "isNew": false,
-      "featured": true,
-      "label": "⭐ 중요",
-      "desc": "수업 시간에 선생님 안내에 따라 접속하세요",
-      "group": "🧠 퀴즈·복습 게임"
-    },
-    {
-      "name": "로봇 대결 아레나",
-      "url": "https://hyungame.duckdns.org/robot/",
-      "emoji": "🦾",
+      "name": "AI 디지털 방탈출",
+      "url": "https://sky-digital-escape.vercel.app/?room=228719",
+      "emoji": "🔐",
       "isNew": false,
       "featured": true,
       "label": "⭐ 중요",
@@ -130,6 +120,22 @@
       "name": "무역왕의 항해",
       "url": "https://trade-king-voyage-icecream.aijinssam.workers.dev/",
       "emoji": "⛵",
+      "isNew": false,
+      "featured": false,
+      "group": "🧠 퀴즈·복습 게임"
+    },
+    {
+      "name": "원 한판!",
+      "url": "https://circle6-hanpan.kcyboy123.workers.dev/match/",
+      "emoji": "⭕",
+      "isNew": false,
+      "featured": false,
+      "group": "🧠 퀴즈·복습 게임"
+    },
+    {
+      "name": "로봇 대결 아레나",
+      "url": "https://hyungame.duckdns.org/robot/",
+      "emoji": "🦾",
       "isNew": false,
       "featured": false,
       "group": "🧠 퀴즈·복습 게임"
